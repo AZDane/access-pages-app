@@ -200,7 +200,7 @@ read-only camera stills.
 
 Access Pages runs as a Home Assistant App. [LayerV](https://layerv.ai) is
 the Recommended and strongest guest-access mode, including remote access.
-Version 0.1.167 also offers optional local-only HTTPS for trusted private
+Access Pages also offers optional local-only HTTPS for trusted private
 networks; that mode does not require a LayerV account.
 
 1.  Install **Access Pages**.
@@ -222,17 +222,19 @@ See [DOCS.md](access_pages/DOCS.md) for complete setup and operating instruction
 
 ## Installation and current release
 
-This is the public Home Assistant App Store repository for **Access Pages 0.1.167**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
+This is the public Home Assistant App Store repository for **Access Pages 0.1.169**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
 
 The default domains are `light,switch,fan,media_player,climate,vacuum,sensor`. Clear `include_domains` to allow all domains, subject to other configured filters and exclusions. Entity categories are configuration aids, not safety classifications; owners remain responsible for reviewing what each entity controls and how guest qURLs are shared.
 
 Release 0.1.167 adds optional local-only guest HTTPS with dedicated DuckDNS DNS-01 certificates, source-network restrictions, and separate listener and provisioner identities. LayerV remains the Recommended default and keeps the local guest port closed. Existing settings, pages, grants, and LayerV connections are preserved; switching access modes revokes guest grants and sessions.
 
+Release 0.1.169 enables scheduled invitations in local-only HTTPS mode when SMTP and the private-network guest listener are ready. Each occurrence receives its own expiring local link, with the existing delivery, retry, history, and revocation controls. Release 0.1.168 improved the guest-mode switch while preserving existing pages and settings.
+
 Version 0.1.162 defaults verification codes to unchecked for new scheduled guests and warns about unsaved entity and page edits. Existing verification choices are preserved; Apply selections keeps a draft until Save page succeeds. Advance delivery remains available for scheduled guests. Choose **24 hours before** (the new-schedule default), **1 hour before**, or **When access starts**; one-time schedules also offer **Immediately after saving**. If the selected email time has passed, a highlighted notice explains that delivery is queued immediately after saving. The original access window remains unchanged. Existing schedules keep their prior delivery timing. See [schedule management documentation](access_pages/DOCS.md#guest-cards-combined-history-and-retention).
 
 Editing, pausing, or deleting a schedule cancels invitations whose access has not started. Active invitations keep their original end unless explicitly revoked. **Revoke guest** ends all current and future invitations for that guest. A fresh link is issued for each occurrence; delivery and access status are shown separately. Registered-account lifetime limits have not been live-tested for a 25-hour invitation; the anonymous account's separate one-day limit is not applied to registered schedules.
 
-Choose **Access now** or **Scheduled access** from **Add guest**. Scheduled invitations require SMTP and use your browser's local timezone by default, with a selector for other zones. Each window receives a fresh emailed qURL and ends at its original deadline, including open sessions.
+Choose **Access now** or **Scheduled access** from **Add guest**. Scheduled invitations require SMTP and use your browser's local timezone by default, with a selector for other zones. Each window receives a fresh emailed guest link and ends at its original deadline, including open sessions. Local-only guest links are reachable only from allowed private networks.
 
 Schedules survive ordinary restarts and upgrades. Home Assistant cold backups exclude a scheduling authorization marker so restored schedules are blocked and their restored grants are revoked before guest services start. Review and resume future invitations after restoring; manual filesystem restores must omit the marker too. Back up the App before updating. No connection reset is required. Both architecture images are validated before publication with SBOMs, provenance and Cosign signing. Existing bounded security assessments retain their December 5, 2026 00:00 UTC expiry. The isolated Home Assistant Green evaluation covered installation, upgrade, restart and rollback; its owner confirmed email delivery and guest control of a demo entity.
 
