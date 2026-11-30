@@ -26,7 +26,8 @@ To add the repository manually, or if the button cannot reach your Home Assistan
 2. Open the top-right menu and select **Repositories**.
 3. Add `https://github.com/AZDane/access-pages-app` and confirm **Add**.
 4. Select **Access Pages**, choose **Install**, then **Start** and **Open Web UI**.
-5. Complete **Connect to LayerV** using your dedicated API key.
+5. Choose **Connect LayerV (Recommended)** using your dedicated API key,
+   or follow the [local-only setup guide](https://github.com/AZDane/access-pages/blob/main/homeassistant-app/LOCAL_ONLY_SETUP.md).
 
 [Installation](access_pages/DOCS.md#installation) ·
 [LayerV setup](access_pages/DOCS.md#set-up-layerv) ·
@@ -197,30 +198,35 @@ read-only camera stills.
 
 ## Getting started
 
-Access Pages runs as a Home Assistant App. Remote guest access is
-provided through [LayerV](https://layerv.ai).
+Access Pages runs as a Home Assistant App. [LayerV](https://layerv.ai) is
+the Recommended and strongest guest-access mode, including remote access.
+Version 0.1.167 also offers optional local-only HTTPS for trusted private
+networks; that mode does not require a LayerV account.
 
 1.  Install **Access Pages**.
-2.  [Create or sign in to a LayerV account](https://layerv.ai/qurl/dashboard/keys/).
-3.  Create a dedicated LayerV API key for this installation. Check
-    **Read qURLs**, **Create, update & delete qURLs**, and
-    **Mint qURL Connector enrollment tokens**. Leave
-    **Redeem tokens and share by CRID (headless access)** unchecked.
-4.  Connect Access Pages to LayerV.
-5.  Create an Access Page and choose its Home Assistant entities and
+2.  Choose an access mode:
+    - **LayerV (Recommended):** [create or sign in to a LayerV account](https://layerv.ai/qurl/dashboard/keys/),
+      create a dedicated API key with **Read qURLs**,
+      **Create, update & delete qURLs**, and
+      **Mint qURL Connector enrollment tokens**, and connect the App.
+      Leave **Redeem tokens and share by CRID (headless access)** unchecked.
+    - **Local-only HTTPS:** use a dedicated DuckDNS hostname and DNS-01
+      credentials, restrict allowed source networks, and expose the guest
+      port only to the intended trusted private network.
+3.  Create an Access Page and choose its Home Assistant entities and
     permitted actions.
-6.  Create a guest, choose the access lifetime and optional protections,
-    and share the generated qURL.
+4.  Create a guest, choose the access lifetime and optional protections,
+    and share the generated guest link.
 
 See [DOCS.md](access_pages/DOCS.md) for complete setup and operating instructions.
 
 ## Installation and current release
 
-This is the public Home Assistant App Store repository for **Access Pages 0.1.165**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links using [LayerV](https://layerv.ai) qURL/NHP. [A LayerV account and dedicated management API key](https://layerv.ai/qurl/dashboard/keys/) are required.
+This is the public Home Assistant App Store repository for **Access Pages 0.1.167**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
 
 The default domains are `light,switch,fan,media_player,climate,vacuum,sensor`. Clear `include_domains` to allow all domains, subject to other configured filters and exclusions. Entity categories are configuration aids, not safety classifications; owners remain responsible for reviewing what each entity controls and how guest qURLs are shared.
 
-Release 0.1.165 closes the guest creation popup after confirming Finished Sharing and prevents the incorrect unsaved-changes warning. Failed requests keep sharing open for retry. It retains the hardened runtime, upstream Python security fixes and independent security checks from 0.1.164. Some dependency findings remain under documented applicability assessments requiring fresh review by November 26, 2026 UTC. No settings migration or connection reset is required.
+Release 0.1.167 adds optional local-only guest HTTPS with dedicated DuckDNS DNS-01 certificates, source-network restrictions, and separate listener and provisioner identities. LayerV remains the Recommended default and keeps the local guest port closed. Existing settings, pages, grants, and LayerV connections are preserved; switching access modes revokes guest grants and sessions.
 
 Version 0.1.162 defaults verification codes to unchecked for new scheduled guests and warns about unsaved entity and page edits. Existing verification choices are preserved; Apply selections keeps a draft until Save page succeeds. Advance delivery remains available for scheduled guests. Choose **24 hours before** (the new-schedule default), **1 hour before**, or **When access starts**; one-time schedules also offer **Immediately after saving**. If the selected email time has passed, a highlighted notice explains that delivery is queued immediately after saving. The original access window remains unchanged. Existing schedules keep their prior delivery timing. See [schedule management documentation](access_pages/DOCS.md#guest-cards-combined-history-and-retention).
 
@@ -228,7 +234,7 @@ Editing, pausing, or deleting a schedule cancels invitations whose access has no
 
 Choose **Access now** or **Scheduled access** from **Add guest**. Scheduled invitations require SMTP and use your browser's local timezone by default, with a selector for other zones. Each window receives a fresh emailed qURL and ends at its original deadline, including open sessions.
 
-Schedules survive ordinary restarts and upgrades. Home Assistant cold backups exclude a scheduling authorization marker so restored schedules are blocked and their restored grants are revoked before guest services start. Review and resume future invitations after restoring; manual filesystem restores must omit the marker too. Back up the App before updating. No connection reset is required. Both architecture images are validated before publication with SBOMs, provenance and Cosign signing. Existing bounded security assessments retain their November 26, 2026 UTC expiry. The isolated Home Assistant Green evaluation covered installation, upgrade, restart and rollback; its owner confirmed email delivery and guest control of a demo entity.
+Schedules survive ordinary restarts and upgrades. Home Assistant cold backups exclude a scheduling authorization marker so restored schedules are blocked and their restored grants are revoked before guest services start. Review and resume future invitations after restoring; manual filesystem restores must omit the marker too. Back up the App before updating. No connection reset is required. Both architecture images are validated before publication with SBOMs, provenance and Cosign signing. Existing bounded security assessments retain their December 5, 2026 00:00 UTC expiry. The isolated Home Assistant Green evaluation covered installation, upgrade, restart and rollback; its owner confirmed email delivery and guest control of a demo entity.
 
 Existing saved pages and guest access remain intact. Before saving an existing page again, allow the domains it uses or remove those controls. This release packages qURL CLI 4.2.0 with [LayerV](https://layerv.ai) Connector 0.14.2 and retains saved Home Assistant settings, administrator configuration and Connector identity. No guest-link migration or automatic identity reset is introduced.
 
@@ -247,7 +253,7 @@ Use the [installation button or manual steps](#install-access-pages) to add the 
 - [Application source](https://github.com/AZDane/access-pages)
 - [Private vulnerability reporting](https://github.com/AZDane/access-pages/security/advisories/new)
 
-The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.165`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.165 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.165).
+The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.167`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.167 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.167).
 
 ## License and branding
 
