@@ -1,5 +1,5 @@
 name: Access Pages Preview
-version: "0.1.177"
+version: "0.1.178"
 slug: access_pages_dev
 description: Preview Access Pages changes with selected Home Assistant controls and real devices
 url: https://github.com/AZDane/access-pages-app/tree/next
