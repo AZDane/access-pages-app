@@ -1,9 +1,10 @@
-name: Access Pages
-version: "0.1.176"
-slug: access_pages
-description: Share selected Home Assistant controls through secure, revocable, expiring guest links
-url: https://github.com/AZDane/access-pages
-image: ghcr.io/azdane/access-pages-app
+name: Access Pages Preview
+version: "0.1.177"
+slug: access_pages_dev
+description: Preview Access Pages changes with selected Home Assistant controls and real devices
+url: https://github.com/AZDane/access-pages-app/tree/next
+image: ghcr.io/azdane/access-pages-app-preview
+stage: experimental
 arch:
   - amd64
   - aarch64
@@ -22,7 +23,7 @@ ports:
 ports_description:
   8443/tcp: Local-only guest HTTPS; leave disabled in LayerV mode
 panel_icon: mdi:shield-account
-panel_title: Access Pages
+panel_title: Access Pages Preview
 homeassistant_api: true
 hassio_role: default
 options:

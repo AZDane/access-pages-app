@@ -103,17 +103,17 @@ You need a Home Assistant installation that supports Apps, running on amd64
 or aarch64 hardware with Home Assistant Core 2026.10.4 or later. Remote guest
 access also requires a [LayerV account and dedicated API key](https://layerv.ai/qurl/dashboard/keys/).
 
-[![Open in Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FAZDane%2Faccess-pages-app)
+[![Open in Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FAZDane%2Faccess-pages-app%23next)
 
 The button opens Home Assistant with the repository URL filled in. Confirm
-**Add**, then select **Access Pages → Install → Start → Open Web UI**.
+**Add**, then select **Access Pages Preview → Install → Start → Open Web UI**.
 
 To add the repository manually, or if the button cannot reach your Home Assistant:
 
 1.  Open **Settings → Apps → Install app** to enter the App store.
 2.  Open the top-right menu and select **Repositories**.
-3.  Add `https://github.com/AZDane/access-pages-app` and confirm **Add**.
-4.  Select **Access Pages**, choose **Install**, then **Start** and **Open Web UI**.
+3.  Add `https://github.com/AZDane/access-pages-app#next` and confirm **Add**.
+4.  Select **Access Pages Preview**, choose **Install**, then **Start** and **Open Web UI**.
 5.  Choose **Connect LayerV (Recommended)** using your dedicated API key,
     following the [LayerV setup instructions](#set-up-layerv), or follow the
     [local-only setup guide](https://github.com/AZDane/access-pages/blob/main/homeassistant-app/LOCAL_ONLY_SETUP.md).
@@ -204,11 +204,13 @@ entities, approve the actions the guest may perform.
 The guest page does not provide the regular Home Assistant dashboard,
 configuration, history, or unrelated entities.
 
-For an Android TV remote, add its `remote` entity and select each key guests
-may use. The guest card shows only those approved keys. An installation that
-already has a saved `include_domains` filter must add `remote` to that App
+For a TV remote, add its `remote` entity, choose **Android TV Remote** or
+**Sony Bravia TV** under **Remote integration**, and select each key guests may
+use. The guest card shows only those approved keys. Existing pages use Android
+TV Remote until you choose a different integration and save. An installation
+that already has a saved `include_domains` filter must add `remote` to that App
 option before the entity appears in the picker. The remote integration and TV
-decide whether each key has an effect.
+decide whether each key has an effect; some Sony commands vary by model.
 
 Creating or saving a page does not itself create guest access. Access is
 created when a guest invitation is issued.

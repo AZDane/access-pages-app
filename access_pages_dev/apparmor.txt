@@ -2,7 +2,7 @@
 
 # Enforced least-privilege profile refined through Home Assistant acceptance
 # testing. Access outside this allowlist is denied and recorded by AppArmor.
-profile access_pages flags=(attach_disconnected,mediate_deleted) {
+profile access_pages_dev flags=(attach_disconnected,mediate_deleted) {
   #include <abstractions/base>
   #include <abstractions/nameservice>
 
