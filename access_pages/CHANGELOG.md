@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.170
+
+**Guest page options and media controls**
+
+- Add optional grouping of guest controls by Home Assistant Area and an optional compact card layout. Compact cards stay in place when a live control appears and a single compact card stays narrow on desktop. Preview prompts you to save changed page settings first. Existing page layouts remain unchanged unless selected.
+- Add an optional Home Assistant-inspired appearance that follows the guest device's light or dark preference. Midnight remains the default theme.
+- Add individually approved media player power and Mute/Unmute controls when the device reports support. Existing media title, artist, and source visibility for approved media players is unchanged.
+- Clarify that local-only HTTPS is supported for private-network guests, while LayerV is the supported path for remote guests. Show the matching guest footer for the active access mode.
+- Preserve existing pages, links, schedules, and settings. No migration or connection reset is required.
+
+**Security review:** Update the signed Chainguard runtime to OpenSSL 4.0.4-r0 after newly high-severity scanner findings on the prior base. This retires 13 bounded OpenSSL CVE assessments whose vendor-fixed packages are now installed. Chainguard reclassified the Windows-only Python `tarfile` advisory CVE-2026-107784 as a false positive for the installed package, so its bounded applicability assessment is also retired. This does not classify Python as patched. Official glibc packages retain fixes for three previously bounded CVEs. The current applicability and standalone reviews expire at **February 26, 2027 00:00 UTC**; both architecture images and all required checks must pass before publication.
+
 ## 0.1.169
 
 **Scheduled invitations for local-only HTTPS**
