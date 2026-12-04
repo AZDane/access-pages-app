@@ -222,9 +222,11 @@ See [DOCS.md](access_pages/DOCS.md) for complete setup and operating instruction
 
 ## Installation and current release
 
-This is the public Home Assistant App Store repository for **Access Pages 0.1.169**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
+This is the public Home Assistant App Store repository for **Access Pages 0.1.179**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
 
-The default domains are `light,switch,fan,media_player,climate,vacuum,sensor`. Clear `include_domains` to allow all domains, subject to other configured filters and exclusions. Entity categories are configuration aids, not safety classifications; owners remain responsible for reviewing what each entity controls and how guest qURLs are shared.
+The default domains are `light,switch,fan,media_player,remote,climate,vacuum,sensor`. Clear `include_domains` to allow all domains, subject to other configured filters and exclusions. Entity categories are configuration aids, not safety classifications; owners remain responsible for reviewing what each entity controls and how guest qURLs are shared.
+
+Release 0.1.179 groups approved TV remote volume controls together on guest cards. This release also adds explicit Android TV Remote, Sony Bravia TV, and Apple TV command profiles. Page owners choose each remote integration and approve individual keys; guests cannot choose arbitrary commands. Owner preview shows Home Assistant rejection status when a command fails.
 
 Release 0.1.167 adds optional local-only guest HTTPS with dedicated DuckDNS DNS-01 certificates, source-network restrictions, and separate listener and provisioner identities. LayerV remains the Recommended default and keeps the local guest port closed. Existing settings, pages, grants, and LayerV connections are preserved; switching access modes revokes guest grants and sessions.
 
@@ -255,7 +257,7 @@ Use the [installation button or manual steps](#install-access-pages) to add the 
 - [Application source](https://github.com/AZDane/access-pages)
 - [Private vulnerability reporting](https://github.com/AZDane/access-pages/security/advisories/new)
 
-The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.167`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.167 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.167).
+The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.179`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.179 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.179).
 
 ## License and branding
 
