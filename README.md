@@ -222,11 +222,11 @@ See [DOCS.md](access_pages/DOCS.md) for complete setup and operating instruction
 
 ## Installation and current release
 
-This is the public Home Assistant App Store repository for **Access Pages 0.1.183**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
+This is the public Home Assistant App Store repository for **Access Pages 0.1.189**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
 
 The default domains are `light,switch,fan,media_player,remote,climate,vacuum,sensor`. Clear `include_domains` to allow all domains, subject to other configured filters and exclusions. Entity categories are configuration aids, not safety classifications; owners remain responsible for reviewing what each entity controls and how guest qURLs are shared.
 
-Release 0.1.183 refreshes the signed security runtime and upgrades qURL to 4.11.2, including controller-loss recovery improvements. It preserves saved pages, settings, and LayerV enrollment. The guest-card improvements from 0.1.182 remain included.
+Release 0.1.189 adds responsive guest layouts and an editable Preview with drag-and-drop arrangement, area grouping, and compact cards. It includes optional advanced climate and light controls, seven guest languages including Danish, configurable top branding with a permanent footer logo, and a guest language selector that is off by default. It also fixes source-picker refresh interruptions and opens API-key setup when switching from local-only mode to LayerV without a key. Existing permissions do not expand automatically.
 
 Release 0.1.179 groups approved TV remote volume controls together on guest cards. This release also adds explicit Android TV Remote, Sony Bravia TV, and Apple TV command profiles. Page owners choose each remote integration and approve individual keys; guests cannot choose arbitrary commands. Owner preview shows Home Assistant rejection status when a command fails.
 
@@ -259,7 +259,7 @@ Use the [installation button or manual steps](#install-access-pages) to add the 
 - [Application source](https://github.com/AZDane/access-pages)
 - [Private vulnerability reporting](https://github.com/AZDane/access-pages/security/advisories/new)
 
-The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.183`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.183 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.183).
+The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.189`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.189 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.189).
 
 ## License and branding
 
