@@ -10,7 +10,11 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.184** — Item 1 guest layout. Cards pack into responsive
+Preview version: **0.1.185** — Item 1 guest layout and LayerV setup fix.
+Switching from local-only mode now opens the LayerV API-key form automatically
+inside Home Assistant when no key has been configured.
+
+Cards pack into responsive
 columns without large gaps beneath shorter cards. Owners can choose automatic
 layout or up to four columns, a smaller header with optional branding, and
 optional dialogs for supplementary settings. Narrow screens automatically use
