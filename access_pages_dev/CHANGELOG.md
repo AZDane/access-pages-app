@@ -1,5 +1,46 @@
 # Changelog
 
+## 0.1.184
+
+**Guest layout preview — Item 1**
+
+- Pack cards into responsive columns without leaving large gaps below shorter cards. Choose automatic layout or up to four columns, with fewer columns on narrow screens.
+- Use a smaller header, hide empty descriptions, and let owners choose whether to show Access Pages branding.
+- Keep supplementary controls in an optional settings dialog that works on phones and tablets.
+- This preview contains Item 1 only; additional device controls, guest languages, and Wall Tablet features are not included.
+
+## 0.1.183
+
+**Security updates and LayerV connection recovery**
+
+- Upgrade the signed LayerV qURL runtime from 4.2.0 to 4.11.2, including improved recovery after controller connection loss and bounded retries for temporary connection-readiness errors.
+- Refresh the signed Chainguard runtime, build the guest endpoint and LEGO with Go 1.27.5, and update LEGO to v5.10.3. Verify installed Python and glibc fixes and reject invalid HTTP content lengths in the standalone runtime.
+- Preserve saved pages, settings, and existing LayerV enrollment. A native backup rollback continues to revoke restored guest grants and sessions.
+- Keep both architecture images subject to fresh, image-bound security evidence. Nine application-specific non-applicability assessments remain bounded through February 25, 2027 and must be reassessed before February 26, 2027; these assessments are not package fixes.
+
+## 0.1.182
+
+**Clearer guest cards on phones**
+
+- Keep the configured welcome message visible at phone widths.
+- Give compact cards a full row when two columns would crowd names, states, or controls; keep compact multi-column cards on wider pages with even row heights.
+- Let long names, sensor values, and climate controls wrap within cards without horizontal scrolling.
+
+## 0.1.181
+
+**Replace a deleted scheduled invitation**
+
+- Show accepted scheduled invitation emails and their replacements in the guest's invitation history.
+- Let the page owner send a replacement to the original recipient while the access window remains active. The old link and sessions are revoked before a fresh LayerV qURL or local HTTPS link is emailed.
+- Keep the original access start, end, permissions, and verification requirement. Allow up to three replacements per access window, at least one minute apart.
+
+## 0.1.180
+
+**Clearer fan speeds and compact TV remotes**
+
+- Keep Off, 33%, 66%, and 100% on one row in regular guest fan cards, including on narrow phones.
+- Give compact TV remote cards a full row on phones when they share an Area with other cards, so remote buttons remain readable.
+
 ## 0.1.179
 
 **Clearer TV remote volume layout**

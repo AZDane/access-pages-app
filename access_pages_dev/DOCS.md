@@ -385,6 +385,31 @@ An action already dispatched to Home Assistant cannot be undone.
 Revoked and expired guest records move to **Recently ended guests** and
 are retained for 30 days unless deleted earlier.
 
+## Guest-page presentation
+
+Edit a page to change its presentation, then save and use **Preview**.
+An empty description adds no guest-facing message. Existing descriptions and
+custom device names are preserved. The page title is compact; Access Pages
+branding appears in a small footer and can be hidden with **Show Access Pages
+branding**. The connection-provider attribution is separate.
+
+**Maximum guest columns** offers Auto, 1, 2, 3, or 4. Auto retains the existing
+layout, including the existing **Use compact guest cards** option. Choosing a
+number enables a wider responsive grid. It is a maximum: narrower screens and
+larger text reduce the number of columns. Cards remain in the saved order,
+from left to right across the first row, then flowing into the next available
+space beneath shorter cards within the same Area. Cards keep their natural
+height. Document and keyboard order remain unchanged, and later cards are
+never placed above earlier cards.
+Long pages can still require scrolling.
+
+**Open additional settings on demand** is off by default. When enabled, the
+media input/source selector moves into **More settings**. Temperature, HVAC
+mode, brightness, volume, playback, and other everyday controls stay visible.
+The dialog supports keyboard navigation and Escape to close, and appears as a
+bottom sheet on phones. This setting changes presentation only; it does not
+add devices, capabilities, or guest permissions.
+
 ## Configuration reference
 
 ### `theme`
@@ -759,6 +784,17 @@ retirement before another grant is attempted. Local grants are denied directly
 on cancellation and need no LayerV broker. Email retries reuse the same link and
 Message-ID. SMTP can accept an email and lose its acknowledgement, so duplicate
 emails are possible. **Accepted by email server** does not confirm inbox delivery.
+If a guest deletes an accepted scheduled invitation, expand that scheduled guest,
+open **Activity and invitation history**, and choose **Send replacement email**
+on the accepted delivery. Confirming immediately revokes the old link and any
+sessions using it. The App then creates a fresh LayerV qURL or local HTTPS link
+and emails it to the same scheduled address. The original access start and end,
+permissions, and verification requirement remain in force; the replacement
+cannot extend a stay. The new email appears separately in the invitation
+history after the mail server accepts it. Replacement is available only for an
+active grant before its original end, at least one minute after the previous
+accepted email, and at most three times per access window. An interrupted or
+uncertain email send retries the same replacement link and Message-ID.
 Permanent failures or exhausted delivery windows revoke local access and retain
 durable LayerV cleanup where applicable. An ambiguously accepted email can consequently contain an
 already-ended invitation. Use **Refresh schedules** to see upcoming occurrences,
