@@ -969,7 +969,8 @@ can turn a light on, as Home Assistant's light service does.
 
 Guest pages support English, Thai, Dutch, Spanish, French, German and Danish.
 The initial choice follows the browser's supported language preferences; the
-guest can change it using the language selector. Administration stays in English.
+owner can choose a default language and optionally enable a guest language
+selector. Administration stays in English.
 
 In the page editor, **Optional guest translations** lets owners provide page
 titles, welcome messages and selected device names in each language. Empty
@@ -1007,9 +1008,16 @@ Thai, Dutch, Spanish, French, German and Danish. **Show language selector on
 guest page** lets guests change the language and remember their choice in
 that browser. When hidden, the owner-selected language always applies,
 including when the browser has a previously saved choice. Automatic still
-uses the browser's language when the selector is hidden. Existing pages
-continue with Automatic and a visible selector.
+uses the browser's language when the selector is hidden. The selector is off
+by default for new pages and pages without this setting. An explicitly saved
+choice to show the selector is preserved.
 
 These settings change the interface language. Add translated titles, welcome
 messages and device names under **Optional guest translations** when needed;
 otherwise the original owner wording is used.
+
+## Wall Tablet mode (Preview)
+
+Local-only pages can pair a dedicated wall tablet and show a shared guest QR during calendar visits, plus an optional Wi-Fi QR card. Each tablet has separate revocable authorization; phones use ordinary guest sessions. Tablets and phones must reach the local Access Pages HTTPS endpoint. Intended for trusted environments. Existing 2-minute to 24-hour calendar windows remain unchanged.
+
+See the [owner setup guide and test checklist](https://github.com/AZDane/access-pages/blob/codex/wall-tablet-local-preview/docs/wall-tablet.md).
