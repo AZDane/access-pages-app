@@ -10,7 +10,7 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.187** — Items 1–3 for testing.
+Preview version: **0.1.188** — Items 1–3 plus editable layout Preview.
 
 - **Layout:** responsive packed columns, compact headers, optional branding and
   More settings. Source selection stays steady during live updates. Switching
@@ -23,6 +23,12 @@ Preview version: **0.1.187** — Items 1–3 for testing.
   with browser-language selection, a guest selector, optional translated owner
   wording and selectable invitation/email languages. Administration stays in
   English. Non-English wording still needs fluent-speaker review.
+
+Open a saved page's **Preview → Arrange layout** to move cards within areas,
+reorder whole areas, adjust columns and compact cards, and inspect phone/tablet
+sizes before saving. Cancel discards changes. Hide the arrange handles to
+check final guest spacing. Grouped areas now have a subtle enclosing box.
+Device controls pause while arranging; the owner session is required to save.
 
 Wall Tablet and Wi-Fi/guest QR features are not included in this Preview.
 
