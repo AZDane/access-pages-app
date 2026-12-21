@@ -10,7 +10,7 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.188** — Items 1–3 plus editable layout Preview.
+Preview version: **0.1.189** — Items 1–3 plus editable layout Preview.
 
 - **Layout:** responsive packed columns, compact headers, optional branding and
   More settings. Source selection stays steady during live updates. Switching
@@ -28,10 +28,12 @@ Open a saved page's **Preview → Arrange layout** to move cards within areas,
 reorder whole areas, adjust columns and compact cards, and inspect phone/tablet
 sizes before saving. Cancel discards changes. Hide the arrange handles to
 check final guest spacing. Grouped areas now have a subtle enclosing box.
+The Preview toolbar fits phones and tablets. Drop anywhere on a card to take
+its position; Earlier/Later buttons move one place in the order.
 Device controls pause while arranging; the owner session is required to save.
 
 Wall Tablet and Wi-Fi/guest QR features are not included in this Preview.
 
 [Setup and operating documentation](access_pages_dev/DOCS.md) ·
 [Changelog](access_pages_dev/CHANGELOG.md) ·
-[Source and feedback](https://github.com/AZDane/access-pages/pull/176)
+[Source and feedback](https://github.com/AZDane/access-pages/pull/177)
