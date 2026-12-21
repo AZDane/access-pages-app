@@ -30,6 +30,10 @@ sizes before saving. Cancel discards changes. Hide the arrange handles to
 check final guest spacing. Grouped areas now have a subtle enclosing box.
 The Preview toolbar fits phones and tablets. Drop anywhere on a card to take
 its position; Earlier/Later buttons move one place in the order.
+In **Edit**, choose the default guest language and whether guests see the
+language selector. A hidden selector always uses the owner's language setting.
+**Show Access Pages branding** controls the restored top logo; the small footer
+logo stays visible.
 Device controls pause while arranging; the owner session is required to save.
 
 Wall Tablet and Wi-Fi/guest QR features are not included in this Preview.
