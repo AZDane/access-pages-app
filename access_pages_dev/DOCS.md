@@ -950,3 +950,33 @@ before starting the restored App. Copying the database together with a matching
 permit outside Home Assistant bypasses automatic restore detection. A significant
 backward clock jump also blocks schedules and cancels their outstanding access;
 correct system time before resuming.
+
+#### Additional device settings
+
+When Home Assistant reports support, the page editor offers separate controls
+for climate presets, fan modes and swing modes, and light colour and colour
+temperature. Select and save each additional control deliberately. Existing
+pages do not gain these permissions automatically. Guests open **More settings**
+to use them; temperature, HVAC mode and brightness stay on the main card.
+Mode names follow the integration's reported options.
+
+Dimmable lights keep their brightness control while off. If Home Assistant does
+not report the current value, the page says **Current value unavailable** and
+lets the guest choose a value explicitly. Colour and colour-temperature changes
+can turn a light on, as Home Assistant's light service does.
+
+#### Guest languages
+
+Guest pages support English, Thai, Dutch, Spanish, French, German and Danish.
+The initial choice follows the browser's supported language preferences; the
+guest can change it using the language selector. Administration stays in English.
+
+In the page editor, **Optional guest translations** lets owners provide page
+titles, welcome messages and selected device names in each language. Empty
+translations preserve the original wording; Home Assistant entity names do not
+change. Integration-provided content such as radio station names remains as
+configured in Home Assistant.
+
+Choose **Invitation language** for a manual invitation or **Email language** for
+a schedule. Existing invitations default to English. Translations in Preview
+still need fluent-speaker review, particularly device terminology and Thai tone.
