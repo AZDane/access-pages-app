@@ -10,7 +10,9 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.185** — Item 1 guest layout and LayerV setup fix.
+Preview version: **0.1.186** — Item 1 guest layout, stable source selection and LayerV setup fix.
+The source dropdown stays open during live updates, both inline and in More
+settings. Changes to allowed sources and access still take effect.
 Switching from local-only mode now opens the LayerV API-key form automatically
 inside Home Assistant when no key has been configured.
 
