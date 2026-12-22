@@ -10,7 +10,7 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.189** — Items 1–3 plus editable layout Preview.
+Preview version: **0.1.192** — Wall Tablet mode, multi-day calendar visits, guest-loading fixes and local DNS diagnostics.
 
 - **Layout:** responsive packed columns, compact headers, optional branding and
   More settings. Source selection stays steady during live updates. Switching

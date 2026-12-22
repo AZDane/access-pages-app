@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.1.194
+
+- Bring the 0.1.193 guest-loading hotfix and UTC DNS diagnostics into Preview while retaining Wall Tablet mode and multi-day calendar visits.
+- Complete the image-bound SQLite assessment for Preview's tablet and scheduling paths and retain the existing security review deadlines.
+- Fix browser-test cleanup during live refresh without changing guest behavior.
+
+## 0.1.193
+
+- Stable hotfix based on 0.1.189. Does not include Preview's Wall Tablet mode or multi-day calendar changes.
+- Fix guest pages stuck at “Loading available controls…” by allowing the guest language module, translations, theme stylesheet and Thai font through the isolated guest endpoint. Keep owner-only assets blocked.
+- Add UTC-stamped local DuckDNS update and certificate-operation diagnostics, including update triggers and observed DNS values, without logging credentials.
+
+- Refresh reviewed publisher closure records and add an image-bound assessment of the unused SQLite FTS5 path; retain security checks and existing review deadlines.
+
+## 0.1.192
+
+- Fix guest pages stuck at “Loading available controls…” by allowing the guest language module, translations, theme stylesheet and Thai font through the isolated guest endpoint. Keep owner-only assets blocked.
+- Log local DuckDNS update attempts and results with UTC timestamps, the trigger, observed A/AAAA records and intended records. Distinguish unavailable DNS observations from empty answers; never log credentials.
+- Log provisioner startup and certificate-operation start/completion/failure to help investigate unattended DNS activity.
+
 ## 0.1.191
 
 - Allow multi-day calendar visits in Local-only and LayerV modes, up to the configured qURL lifetime (default 30 days), instead of a separate 24-hour visit cap.
