@@ -10,7 +10,7 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.199** — browser-only tablet setup, active guest sharing, clear waiting messages and the guest calendar.
+Preview version: **0.1.200** — browser-only tablet setup, active guest sharing, clear waiting messages and the guest calendar. Inactive tablet pages avoid repeated disk writes, and guest email no longer blocks tablet refresh or revocation.
 
 - **Layout:** responsive packed columns, compact headers, optional branding and
   More settings. Source selection stays steady during live updates. Switching
