@@ -222,9 +222,11 @@ See [DOCS.md](access_pages/DOCS.md) for complete setup and operating instruction
 
 ## Installation and current release
 
-This is the public Home Assistant App Store repository for **Access Pages 0.1.200**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
+This is the public Home Assistant App Store repository for **Access Pages 0.1.201**. Access Pages shares selected Home Assistant controls through expiring, revocable guest links. [LayerV](https://layerv.ai) qURL/NHP remains the Recommended and strongest mode; a LayerV account and dedicated management API key are required only when using LayerV. Optional local-only HTTPS is available for trusted private networks.
 
 The default domains are `light,switch,fan,media_player,remote,climate,vacuum,sensor`. Clear `include_domains` to allow all domains, subject to other configured filters and exclusions. Entity categories are configuration aids, not safety classifications; owners remain responsible for reviewing what each entity controls and how guest qURLs are shared.
+
+Release 0.1.201 clarifies the inactive Wall Tablet screen: controls appear automatically when a scheduled guest stay begins. It replaces the misleading empty-page warning between stays in all seven guest languages.
 
 Release 0.1.200 adds local-only Wall Tablet mode with one paired tablet per page, non-overlapping guest stays, a colored selection calendar, and movable Wi-Fi and phone-access QR cards. The tablet needs only a browser and stays enrolled between guests; controls and QR access follow the guest dates. Owners can share active guest access by link, QR download or configured email. Inactive pages avoid repeated disk writes, and email delivery no longer blocks tablet refresh or revocation. See the [Wall Tablet guide](https://github.com/AZDane/access-pages/blob/main/docs/wall-tablet.md).
 
@@ -261,7 +263,7 @@ Use the [installation button or manual steps](#install-access-pages) to add the 
 - [Application source](https://github.com/AZDane/access-pages)
 - [Private vulnerability reporting](https://github.com/AZDane/access-pages/security/advisories/new)
 
-The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.200`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.200 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.200).
+The App uses the versioned image `ghcr.io/azdane/access-pages-app:0.1.201`. This normal release also updates the latest image tags; existing versioned images remain available. See the [0.1.201 release notes](https://github.com/AZDane/access-pages/releases/tag/v0.1.201).
 
 ## License and branding
 
