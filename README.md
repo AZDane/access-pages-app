@@ -10,7 +10,7 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.192** — Wall Tablet mode, multi-day calendar visits, guest-loading fixes and local DNS diagnostics.
+Preview version: **0.1.199** — browser-only tablet setup, active guest sharing, clear waiting messages and the guest calendar.
 
 - **Layout:** responsive packed columns, compact headers, optional branding and
   More settings. Source selection stays steady during live updates. Switching
@@ -36,8 +36,13 @@ language selector. A hidden selector always uses the owner's language setting.
 logo stays visible.
 Device controls pause while arranging; the owner session is required to save.
 
-Wall Tablet and Wi-Fi/guest QR features are not included in this Preview.
+Wall Tablet mode supports one enrolled tablet per page in local-only mode.
+Use Tablet setup to send a short-lived setup link or display its QR; the tablet
+needs only a browser. Use Guests to select non-overlapping stays on the colored
+calendar. Share active guest access by link, QR download or configured email.
+Wi-Fi and phone-access QR cards are hidden between stays. Tablets and phones
+must be able to reach the local Access Pages HTTPS endpoint.
 
 [Setup and operating documentation](access_pages_dev/DOCS.md) ·
 [Changelog](access_pages_dev/CHANGELOG.md) ·
-[Source and feedback](https://github.com/AZDane/access-pages/pull/177)
+[Source and feedback](https://github.com/AZDane/access-pages/pull/178)
