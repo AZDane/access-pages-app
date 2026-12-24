@@ -10,7 +10,9 @@ Pages, guests, and settings from the regular Access Pages App are not copied.
 The local guest HTTPS port defaults to disabled; if you enable it while the
 regular App is running, assign a different host port.
 
-Preview version: **0.1.201** — browser-only tablet setup, active guest sharing, clear waiting messages and the guest calendar. Inactive tablet pages avoid repeated disk writes, and guest email no longer blocks tablet refresh or revocation.
+Preview version: **0.1.202** — browser-only tablet setup, active guest sharing, clear waiting messages and the guest calendar. Inactive tablet pages avoid repeated disk writes, and guest email no longer blocks tablet refresh or revocation.
+
+Version 0.1.202 fixes tablet control clicks incorrectly ending access and restores automatic recovery after temporary authorization failures. Server-side expiry and revocation remain enforced; failed commands are not replayed.
 
 The inactive tablet now explains when room controls will appear and how to add a guest stay, instead of incorrectly saying that no controls are assigned.
 
@@ -47,4 +49,4 @@ must be able to reach the local Access Pages HTTPS endpoint.
 
 [Setup and operating documentation](access_pages_dev/DOCS.md) ·
 [Changelog](access_pages_dev/CHANGELOG.md) ·
-[Source and feedback](https://github.com/AZDane/access-pages/pull/181)
+[Source and feedback](https://github.com/AZDane/access-pages/pull/182)
